@@ -99,7 +99,7 @@
 			<artifactId>lombok</artifactId>
 			<version>1.18.30</version> <!-- latest compatible with Java 21 -->
 			<scope>provided</scope>
-		</dependency>
+			</dependency>
 
 
 
@@ -144,6 +144,7 @@
 				</configuration>
 			</plugin>
 		</plugins>
+		
 	</build>
 
 </project>
